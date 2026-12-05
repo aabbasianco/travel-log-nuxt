@@ -1,9 +1,9 @@
 {
   "version": "7",
   "dialect": "sqlite",
-  "id": "98238a25-b34e-4970-bb92-34bad9fe9a44",
+  "id": "48e2d731-db94-40f4-925e-7f569ad52420",
   "prevIds": [
-    "9c048f62-4e9e-4905-ade3-37db3525a974"
+    "00000000-0000-0000-0000-000000000000"
   ],
   "ddl": [
     {
@@ -67,7 +67,7 @@
     {
       "table": "account",
       "name": "userId",
-      "type": "text",
+      "type": "integer",
       "notNull": true,
       "autoincrement": false,
       "default": null,
@@ -237,7 +237,7 @@
     {
       "table": "session",
       "name": "userId",
-      "type": "text",
+      "type": "integer",
       "notNull": true,
       "autoincrement": false,
       "default": null,
@@ -843,6 +843,16 @@
       ],
       "nameExplicit": false,
       "entityType": "pks"
+    },
+    {
+      "table": "location",
+      "name": "location_name_user_id_unique",
+      "columns": [
+        "name",
+        "user_id"
+      ],
+      "nameExplicit": false,
+      "entityType": "uniques"
     },
     {
       "table": "session",
