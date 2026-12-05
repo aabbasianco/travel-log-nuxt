@@ -9,6 +9,8 @@ export default defineNuxtConfig({
     "@nuxt/icon/module",
     "@nuxtjs/color-mode",
     "@pinia/nuxt",
+    "@vee-validate/nuxt",
+    "nuxt-csurf",
   ],
   experimental: {
     typedPages: true,

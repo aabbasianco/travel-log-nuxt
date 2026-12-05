@@ -19,12 +19,29 @@ function toggleSidebar() {
         <Icon v-else name="tabler:chevron-right" size="32" />
       </div>
       <div class="flex flex-col">
-        <SidebarButton :collapsed="isSidebarOpen" label="Locations" icon="tabler:map" href="/dashboard" />
-        <SidebarButton :collapsed="isSidebarOpen" label="Add Locations" icon="tabler:circle-plus-filled" href="/dashboard/add" />
+        <SidebarButton
+          :collapsed="isSidebarOpen"
+          label="Locations"
+          icon="tabler:map"
+          href="/dashboard"
+        />
+        <SidebarButton
+          :collapsed="isSidebarOpen"
+          label="Add Locations"
+          icon="tabler:circle-plus-filled"
+          href="/dashboard/add"
+        />
         <div class="divider m-0" />
-        <SidebarButton :collapsed="isSidebarOpen" label="Sign Out" icon="tabler:logout-2" href="/sign-out" />
+        <SidebarButton
+          :collapsed="isSidebarOpen"
+          label="Sign Out"
+          icon="tabler:logout-2"
+          href="/sign-out"
+        />
       </div>
     </div>
-    <div class="flex-1" />
+    <div class="flex-1">
+      <NuxtPage />
+    </div>
   </div>
 </template>
